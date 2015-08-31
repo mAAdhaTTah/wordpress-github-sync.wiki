@@ -27,6 +27,10 @@ Now that you're syncing your posts to GitHub, you probably want to customize how
         * 'layout'
         * 'permalink'
         * 'published'
+* `wpghs_content_export` (with a string, the post's content)
+    * This filter is fired before the post content is exported from WordPress. Use it to make any last conversions before the content is exported. **Make sure you reverse the conversion on the import hook.**
+* `wpghs_content_import` (with a string, the post's content)
+    * This filter is fired before the post content is imported from GitHub. Use it to reverse any conversions made on export to GitHub.
 
 # Using the WordPress_GitHub_Sync_Post object
 
