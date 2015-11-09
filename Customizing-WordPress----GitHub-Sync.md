@@ -31,6 +31,12 @@ Now that you're syncing your posts to GitHub, you probably want to customize how
     * This filter is fired before the post content is exported from WordPress. Use it to make any last conversions before the content is exported. **Make sure you reverse the conversion on the import hook.**
 * `wpghs_content_import` (with a string, the post's content)
     * This filter is fired before the post content is imported from GitHub. Use it to reverse any conversions made on export to GitHub.
+* `wpghs_line_endings` (with a string, the Unix line ending `"\n"`)
+    * This filter returns the line ending the posts exported to GitHub are normalized to. Use it to set your preferred default line ending.
+* `wpghs_pre_import_args` (with an array, the `wp_{insert/update}_post` arguments, and a WPGHS_Post object)
+    * This filter is fired before imported posts are are saved to the database. Use it to add arguments to the update/insert calls.
+* `wpghs_pre_import_meta` (with an array, the postmeta to save, and a WPGHS_Post object)
+    * This filter is called before the post meta is saved to the object. Use it to save the post meta to another location and return only the data you want to save to the post's meta.
 
 # Using the WordPress_GitHub_Sync_Post object
 
