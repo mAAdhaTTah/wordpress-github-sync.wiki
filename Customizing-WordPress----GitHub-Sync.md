@@ -37,6 +37,10 @@ Now that you're syncing your posts to GitHub, you probably want to customize how
     * This filter is fired before imported posts are are saved to the database. Use it to add arguments to the update/insert calls.
 * `wpghs_pre_import_meta` (with an array, the postmeta to save, and a WPGHS_Post object)
     * This filter is called before the post meta is saved to the object. Use it to save the post meta to another location and return only the data you want to save to the post's meta.
+* `wpghs_sync_branch` (with a string, `'master'`)
+    * The branch the WordPress install should sync itself with.
+* `wpghs_commit_msg_tag` (with a string, `'wpghs'`)
+    * A tag appended to the end of the commit message which is appended with a ` - `. The tag is used to validate whether the commit has been synced to this WordPress install yet.
 
 # Using the WordPress_GitHub_Sync_Post object
 
