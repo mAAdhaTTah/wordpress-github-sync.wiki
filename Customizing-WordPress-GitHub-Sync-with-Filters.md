@@ -41,7 +41,3 @@ Now that you're syncing your posts to GitHub, you probably want to customize how
     * The branch the WordPress install should sync itself with.
 * `wpghs_commit_msg_tag` (with a string, `'wpghs'`)
     * A tag appended to the end of the commit message which is appended with a ` - `. The tag is used to validate whether the commit has been synced to this WordPress install yet.
-
-# Using the WordPress_GitHub_Sync_Post object
-
-Many of the above filters make our custom post object available to you as well. Check out the [source](https://github.com/benbalter/wordpress-github-sync/blob/master/lib/post.php) to see what methods are available. If you'd like to access the WP_Post object directly, that is available as the `post` property in our custom post object.
