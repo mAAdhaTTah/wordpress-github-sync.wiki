@@ -1,1 +1,1 @@
-`TODO`
+This documentation still needs to be filled out. In the meantime, check out this [issue](https://github.com/mAAdhaTTah/wordpress-github-sync/issues/110) and this [pull request](https://github.com/mAAdhaTTah/wordpress-github-sync/pull/111) to see how it's implemented and what filters you need to overwrite.
