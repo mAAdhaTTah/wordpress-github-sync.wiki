@@ -1,7 +1,3 @@
-Now that you're syncing your posts to GitHub, you probably want to customize how that process works.
-
-# Available Filters
-
 * `wpghs_commit_msg_full`
     * This is the commit message for doing a full site export. The filter passes in the current commit message. You should return a string with your custom commit message.
 * `wpghs_commit_msg_single` (with Post, a WPGHS_Post object)
