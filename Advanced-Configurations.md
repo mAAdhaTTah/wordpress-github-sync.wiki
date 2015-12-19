@@ -1,0 +1,1 @@
+* [Adding values other than `post_meta` to the frontmatter](https://github.com/mAAdhaTTah/wordpress-github-sync/issues/122)
