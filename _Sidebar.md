@@ -1,6 +1,6 @@
-### Hooks
+# Hooks
 
-Filters
+## Filters
 
 * [wpghs_commit_msg_single]
 
