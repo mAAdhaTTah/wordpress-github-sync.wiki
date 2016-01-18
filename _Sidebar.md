@@ -1,6 +1,6 @@
 # Hooks
 
-* See [Codex] for more information
+See [Codex] for more information.
 
 ## Filters
 
