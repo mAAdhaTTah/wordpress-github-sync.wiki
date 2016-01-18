@@ -11,4 +11,6 @@ See [Codex] for more information.
 
 # Advanced Configurations
 
-* [Adding values other than `post_meta` to the frontmatter](https://github.com/mAAdhaTTah/wordpress-github-sync/issues/122)
+* [Adding Values Other than `post_meta` to Frontmatter](https://github.com/mAAdhaTTah/wordpress-github-sync/issues/122)
+
+* [Keep Multiple Sites in Sync with WordPress GitHub Sync](https://github.com/mAAdhaTTah/wordpress-github-sync/wiki/Keep-Multiple-Sites-in-Sync-with-WordPress-GitHub-Sync)
